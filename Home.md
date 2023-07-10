@@ -13,7 +13,7 @@ This is my first line
 Welcome to the sv wiki!
 
 <div align="left">
-      <a href="https://https://youtu.be/8OBfr46Y0cQ">
+      <a href="https://youtu.be/8OBfr46Y0cQ">
          <img src="https://img.youtube.com/vi/8OBfr46Y0cQ/0.jpg" style="width:100%;">
       </a>
 </div>
